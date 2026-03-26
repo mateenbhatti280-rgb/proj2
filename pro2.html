@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: Arial;
+    }
+
+    .container {
+      width: 80%;
+      margin: auto;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .card {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .card:hover {
+      background-color: #f5f5f5;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Hobby</h2>
+
+    <div class="grid">
+      <div class="card">Art</div>
+      <div class="card">Reading</div>
+      <div class="card">Gardening</div>
+      <div class="card">Music</div>
+      <div class="card">Photography</div>
+      <div class="card">Sports</div>
+    </div>
+  </div>
+
+</body>
+</html>
